@@ -1,3 +1,7 @@
+## Version 3 — physical overview update
+
+Replaced the physical overview illustration with the latest user-requested revision. Use the detailed engineering diagram and cabling CSV for individual point-to-point connections; the generated overview is illustrative and contains ambiguous line crossings.
+
 # Changelog
 
 ## v2 — vSAN expansion
