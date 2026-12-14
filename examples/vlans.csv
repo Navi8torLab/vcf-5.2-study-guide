@@ -1,0 +1,13 @@
+vlan,purpose,subnet,mtu_target
+99,OOB,10.52.99.0/24,1500
+100,Management,10.52.100.0/24,1500
+110,Mgmt vMotion,10.52.110.0/24,9000
+120,Mgmt vSAN,10.52.120.0/24,9000
+130,Mgmt host TEP,10.52.130.0/24,9000
+210,Work vMotion,10.52.210.0/24,9000
+220,Work vSAN,10.52.220.0/24,9000
+230,Work host TEP,10.52.230.0/24,9000
+240,Edge TEP,10.52.240.0/24,9000
+251,Edge external A,10.52.251.0/24,design-dependent
+252,Edge external B,10.52.252.0/24,design-dependent
+300,Guest VLAN,10.53.30.0/24,1500

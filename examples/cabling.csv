@@ -1,0 +1,25 @@
+cable_id,device_a,port_a,device_b,port_b,purpose
+H01-1,R660-01,NIC uplink 1,ToR-A,Eth1/1,Independent trunk
+H01-2,R660-01,NIC uplink 2,ToR-B,Eth1/1,Independent trunk
+H02-1,R660-02,NIC uplink 1,ToR-A,Eth1/2,Independent trunk
+H02-2,R660-02,NIC uplink 2,ToR-B,Eth1/2,Independent trunk
+H03-1,R660-03,NIC uplink 1,ToR-A,Eth1/3,Independent trunk
+H03-2,R660-03,NIC uplink 2,ToR-B,Eth1/3,Independent trunk
+H04-1,R660-04,NIC uplink 1,ToR-A,Eth1/4,Independent trunk
+H04-2,R660-04,NIC uplink 2,ToR-B,Eth1/4,Independent trunk
+H05-1,R760-01,NIC uplink 1,ToR-A,Eth1/5,Independent trunk
+H05-2,R760-01,NIC uplink 2,ToR-B,Eth1/5,Independent trunk
+H06-1,R760-02,NIC uplink 1,ToR-A,Eth1/6,Independent trunk
+H06-2,R760-02,NIC uplink 2,ToR-B,Eth1/6,Independent trunk
+H07-1,R760-03,NIC uplink 1,ToR-A,Eth1/7,Independent trunk
+H07-2,R760-03,NIC uplink 2,ToR-B,Eth1/7,Independent trunk
+H08-1,R760-04,NIC uplink 1,ToR-A,Eth1/8,Independent trunk
+H08-2,R760-04,NIC uplink 2,ToR-B,Eth1/8,Independent trunk
+Core-peer-49,Core-A,Eth1/49,Core-B,Eth1/49,vPC peer-link Po1
+Core-peer-50,Core-A,Eth1/50,Core-B,Eth1/50,vPC peer-link Po1
+ToR-peer-49,ToR-A,Eth1/49,ToR-B,Eth1/49,vPC peer-link Po1
+ToR-peer-50,ToR-A,Eth1/50,ToR-B,Eth1/50,vPC peer-link Po1
+U11,ToR-A,Eth1/51,Core-A,Eth1/51,Double-sided vPC Po100
+U12,ToR-A,Eth1/52,Core-B,Eth1/51,Double-sided vPC Po100
+U21,ToR-B,Eth1/51,Core-A,Eth1/52,Double-sided vPC Po100
+U22,ToR-B,Eth1/52,Core-B,Eth1/52,Double-sided vPC Po100

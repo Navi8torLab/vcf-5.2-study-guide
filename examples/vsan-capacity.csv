@@ -1,0 +1,3 @@
+domain,hosts,data_devices_per_host,device_TB,raw_TB,illustrative_headroom_pct,raw_budget_TB,RAID1_FTT1_logical_TB,ESA_RAID5_2plus1_logical_TB,OSA_RAID5_3plus1_logical_TB
+management,4,4,3.84,61.44,25,46.08,23.04,30.72,34.56
+workload,4,4,3.84,61.44,25,46.08,23.04,30.72,34.56

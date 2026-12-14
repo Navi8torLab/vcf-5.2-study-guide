@@ -1,0 +1,11 @@
+.env
+*.secret
+*.pem
+*.key
+*.pfx
+*.ova
+*.iso
+*.xlsx
+*.log
+__pycache__/
+private/

@@ -1,0 +1,9 @@
+fqdn,management_ip,model,domain,tor_a_port,tor_b_port
+r660-01.example.test,10.52.100.31,R660,management,Eth1/1,Eth1/1
+r660-02.example.test,10.52.100.32,R660,management,Eth1/2,Eth1/2
+r660-03.example.test,10.52.100.33,R660,management,Eth1/3,Eth1/3
+r660-04.example.test,10.52.100.34,R660,management,Eth1/4,Eth1/4
+r760-01.example.test,10.52.100.35,R760,workload,Eth1/5,Eth1/5
+r760-02.example.test,10.52.100.36,R760,workload,Eth1/6,Eth1/6
+r760-03.example.test,10.52.100.37,R760,workload,Eth1/7,Eth1/7
+r760-04.example.test,10.52.100.38,R760,workload,Eth1/8,Eth1/8

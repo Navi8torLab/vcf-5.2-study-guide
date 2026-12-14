@@ -1,0 +1,10 @@
+graph G { graph [bgcolor="white", rankdir=TB, splines=polyline, pad=.3, nodesep=.4, ranksep=.8, labelloc=t, label="Physical topology | 8 dual-homed Dell hosts\nDouble-sided vPC between core and ToR pairs", fontsize=24, fontname="DejaVu Sans"]; node [shape=box, style="rounded,filled", fillcolor="#e6f0fa", color="#27577f", fontname="DejaVu Sans", fontsize=12]; edge [fontname="DejaVu Sans", fontsize=10];
+{rank=same; ca [label="Core A\nNexus | vPC domain 10"]; cb [label="Core B\nNexus | vPC domain 10"];}
+ca -- cb [label="Po1: 2 links + separate keepalive", color="#64748b", constraint=false];
+{rank=same; ta [label="ToR A\nNexus 9K | vPC domain 20"]; tb [label="ToR B\nNexus 9K | vPC domain 20"];}
+ta -- tb [label="Po1: 2 links + separate keepalive", color="#64748b", constraint=false];
+ca -- ta [label="Po100", color="#7c3aed", penwidth=2]; ca -- tb [color="#7c3aed",penwidth=2]; cb -- ta [color="#7c3aed",penwidth=2]; cb -- tb [label="Po100",color="#7c3aed",penwidth=2];
+subgraph cluster_m { label="Management domain | 4 R660"; color="#9db9d5"; style=rounded; rank=same; m1[label="R660-01"];m2[label="R660-02"];m3[label="R660-03"];m4[label="R660-04"]; }
+subgraph cluster_w { label="VI workload domain | 4 R760"; color="#8dbca8"; style=rounded; rank=same; w1[label="R760-01",fillcolor="#e3f3eb"];w2[label="R760-02",fillcolor="#e3f3eb"];w3[label="R760-03",fillcolor="#e3f3eb"];w4[label="R760-04",fillcolor="#e3f3eb"]; }
+ta -- {m1 m2 m3 m4 w1 w2 w3 w4} [color="#2563eb",penwidth=1.5]; tb -- {m1 m2 m3 m4 w1 w2 w3 w4} [color="#16845b",penwidth=1.5];
+legend [shape=plaintext,fillcolor=white,label="Blue = independent ToR A trunk | Green = independent ToR B trunk\nPurple = four members of one inter-pair vPC | OOB/iDRAC omitted\nPort numbers and speeds are examples; see cabling.csv."]; {rank=sink; legend;} m1 -- legend [style=invis]; w4 -- legend [style=invis]; }
