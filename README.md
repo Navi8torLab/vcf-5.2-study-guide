@@ -66,18 +66,3 @@ The original logical infographic simplifies vCenter ownership; each VI workload 
 - [Acceptance checklist](examples/acceptance-checklist.md)
 - [DNS preflight script](scripts/check_dns.py), [ESXi read-only checks](scripts/esxi-health.sh), [PowerCLI inventory](scripts/inventory.ps1)
 
-## Use locally or publish to GitHub
-
-```bash
-cd vcf-5.2-study-guide
-python3 scripts/check_dns.py examples/hosts.csv
-# DNS checks will fail until you replace example records and configure DNS.
-git init -b main
-git add .
-git commit -m "Add VCF 5.2 study guide and build reference"
-# Create an empty GitHub repository before adding your remote.
-git remote add origin https://github.com/YOUR-ACCOUNT/vcf-5.2-study-guide.git
-git push -u origin main
-```
-
-Do not commit passwords, tokens, support bundles, production IP inventories or completed Cloud Builder workbooks. Proprietary installers are not included. Follow vendor licensing and support requirements.
