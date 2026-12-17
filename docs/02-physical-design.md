@@ -1,6 +1,8 @@
 # 02 — Physical infrastructure
 
-![Engineering topology](../diagrams/05-physical-engineering.png)
+![Physical topology — direct host cables](../diagrams/03-physical-overview.png)
+
+Each of the eight hosts has two independent physical cables, one to a unique port on each ToR. See the [alternate engineering topology](../diagrams/05-physical-engineering.png).
 
 ## Host roles
 
